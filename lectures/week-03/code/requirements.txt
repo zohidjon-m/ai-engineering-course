@@ -1,0 +1,6 @@
+httpx>=0.29,<1
+openai>=3.61,<4
+tiktoken>=0.14,<1
+python-dotenv>=1.2,<2
+ipykernel>=7,<8
+anthropic>=2.15,<3
